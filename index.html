@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini AI Chatbot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <header class="chat-header">
+            <div class="bot-avatar">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10H12V2z"></path><path d="M12 12L2.1 12.1"></path><path d="m4.5 9.1 1.4 1.4"></path><path d="M10.5 4.5 9.1 5.9"></path><path d="m14.9 19.5 1.4-1.4"></path><path d="M19.5 14.9 18.1 13.5"></path></svg>
+            </div>
+            <div class="header-info">
+                <h1>Dhanush AI</h1>
+                <p>Gemini 2.5 Flash Powered</p>
+            </div>
+        </header>
+
+        <main id="chat-messages">
+            <div class="message bot-message">
+                Hello! I am Dhanush AI, powered by Gemini 2.5 Flash. How can I assist you today?
+            </div>
+        </main>
+
+        <div id="typing-indicator" class="typing" style="display: none;">Dhanush is thinking...</div>
+
+        <div class="input-area">
+            <input type="text" id="user-input" placeholder="Type your message here..." autocomplete="off">
+            <button id="send-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
